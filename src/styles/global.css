@@ -1,0 +1,107 @@
+/* ─── GLOBAL: variables + reset ─── */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Fighter palette */
+  --red:            #C0392B;
+  --red-dark:       #922B21;
+  --bg:             #0A0A0A;
+  --bg-warm:        #1A0505;
+  --text-light:     #DECBCB;
+  --text-gray:      #9E9E9E;
+  --surface:        #140606;
+  --surface-border: #2A1010;
+
+  /* Referee palette */
+  --blue:           #007CE8;
+  --blue-dark:      #0268C2;
+  --blue-light:     #0088FF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--bg);
+  color: var(--text-light);
+}
+
+/* ─── Shared utilities ─── */
+.rf-eyebrow {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.875rem;
+}
+
+.rf-section-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 0.95;
+  margin-bottom: 1.5rem;
+}
+
+.rf-body-text {
+  color: var(--text-gray);
+  font-size: 0.975rem;
+  line-height: 1.8;
+}
+
+/* Shared buttons */
+.rf-btn {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.9rem 2.25rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: transform 0.15s, filter 0.15s;
+  border-radius: 2px;
+  color: #fff;
+}
+.rf-btn:hover  { transform: translateY(-2px); filter: brightness(1.1); }
+.rf-btn:active { transform: translateY(0); }
+.rf-btn--fighter  { background: var(--red); }
+.rf-btn--referee  { background: var(--blue); }
+
+.rf-btn-sm {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 2px;
+  transition: opacity 0.15s, transform 0.15s;
+  color: #fff;
+}
+.rf-btn-sm:hover { opacity: 0.85; transform: translateY(-1px); }
+.rf-btn-sm--fighter { background: var(--red); }
+.rf-btn-sm--referee { background: var(--blue); }

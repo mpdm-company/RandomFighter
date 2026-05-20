@@ -1,0 +1,37 @@
+/* ─── Stats Bar ─── */
+
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  padding: 2.5rem 2rem;
+  border-top: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-border);
+  background: var(--surface);
+}
+
+.stats-bar__item {
+  text-align: center;
+}
+
+.stats-bar__value {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: #fff;
+  display: block;
+  letter-spacing: -0.02em;
+}
+
+.stats-bar__label {
+  font-size: 0.7rem;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .stats-bar { gap: 2rem; }
+}

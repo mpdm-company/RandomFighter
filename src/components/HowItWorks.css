@@ -1,0 +1,61 @@
+/* ─── How It Works ─── */
+
+.how {
+  padding: 6rem 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.how__eyebrow {
+  color: var(--red);
+}
+
+.how__title {
+  text-align: center;
+}
+
+.how__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 3.5rem;
+  text-align: left;
+}
+
+.how__step {
+  padding: 2rem 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 3px;
+}
+
+.how__step-number {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--surface-border);
+  line-height: 1;
+  margin-bottom: 0.875rem;
+  display: block;
+}
+
+.how__step-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.how__step-desc {
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .how__steps { grid-template-columns: 1fr; }
+}

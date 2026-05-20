@@ -1,0 +1,123 @@
+/* ─── Roles ─── */
+
+.roles {
+  padding: 6rem 2rem;
+  background: var(--bg-warm);
+  border-top: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.roles__header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.roles__title {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.roles__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* Card base */
+.roles__card {
+  border-radius: 3px;
+  padding: 2.25rem 1.75rem;
+  border: 1px solid;
+  position: relative;
+  overflow: hidden;
+}
+
+.roles__card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+
+/* Fighter card */
+.roles__card--fighter {
+  background-image: url('../assets/imgs/fondo-cemento.png');
+  background-size: cover;
+  background-position: center;
+  border-color: var(--surface-border);
+}
+.roles__card--fighter::before { background: var(--red); }
+
+/* Referee card */
+.roles__card--referee {
+  background-image: url('../assets/imgs/fondo-tatami2.png');
+  background-size: cover;
+  background-position: center;
+  border-color: #0B1E38;
+}
+.roles__card--referee::before { background: var(--blue); }
+
+/* Tag */
+.roles__tag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: 2px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+.roles__tag--fighter { background: rgba(192, 57, 43, 0.18); color: var(--red); }
+.roles__tag--referee { background: rgba(0, 124, 232, 0.14); color: var(--blue-light); }
+
+/* Name */
+.roles__name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.9rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+/* Description */
+.roles__desc {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  margin-bottom: 1.75rem;
+  color: var(--text-gray);
+}
+.roles__desc--referee { color: #5A8AB0; }
+
+/* Features list */
+.roles__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 2.25rem;
+}
+
+.roles__features li {
+  font-size: 0.825rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.roles__check {
+  font-weight: 700;
+}
+.roles__check--fighter { color: var(--red); }
+.roles__check--referee { color: var(--blue); }
+
+/* Responsive */
+@media (max-width: 700px) {
+  .roles__grid { grid-template-columns: 1fr; }
+}
