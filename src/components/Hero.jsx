@@ -16,7 +16,7 @@ export default function Hero() {
 
         <h1 className="hero__title">
           <span className="hero__title--red">Random</span>
-          Fighters
+          Fighter
         </h1>
 
         <p className="hero__sub">
@@ -27,7 +27,7 @@ export default function Hero() {
           <a href="#roles" className="rf-btn rf-btn--fighter">
             Soy Peleador
           </a>
-          <a href="#roles" className="rf-btn rf-btn--referee">
+          <a href="#plans" className="rf-btn rf-btn--referee">
             Soy Manager
           </a>
         </div>

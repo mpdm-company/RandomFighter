@@ -1,3 +1,3 @@
-import logoImg from "./imgs/RF_logo_t.png";
+import logoImg from "./imgs/LOGO-RF.png";
 
 export const logoSrc = logoImg;

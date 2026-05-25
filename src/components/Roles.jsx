@@ -43,12 +43,24 @@ export default function Roles() {
               </li>
             ))}
           </ul>
-          <a href="#" className="rf-btn-sm rf-btn-sm--fighter">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.mpdm.randomfighter.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rf-btn-sm rf-btn-sm--fighter"
+          >
             Acceder como alumno
           </a>
+
+          {/* Logo independiente — ajustar bottom/right a gusto */}
+          <img
+            src="/src/assets/imgs/LOGO-RF.png"
+            alt="Random Fighters logo"
+            className="roles__brand-logo RF"
+          />
         </div>
 
-        {/* Referee card */}
+        {/* Manager card */}
         <div className="roles__card roles__card--referee">
           <span className="roles__tag roles__tag--referee">Propietario</span>
           <h3 className="roles__name">
@@ -65,9 +77,21 @@ export default function Roles() {
               </li>
             ))}
           </ul>
-          <a href="#" className="rf-btn-sm rf-btn-sm--referee">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.mpdm.refereefighters.referee_fighters_dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rf-btn-sm rf-btn-sm--referee"
+          >
             Acceder como propietario
           </a>
+
+          {/* Logo independiente — ajustar bottom/right a gusto */}
+          <img
+            src="/src/assets/imgs/LOGO-RFM.png"
+            alt="Random Fighters Manager logo"
+            className="roles__brand-logo RFM"
+          />
         </div>
       </div>
     </section>

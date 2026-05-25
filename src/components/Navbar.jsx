@@ -16,14 +16,15 @@ export default function Navbar() {
       <div className="navbar__brand">
         <img src={logoSrc} alt="Random Fighters logo" className="navbar__logo" />
         <div className="navbar__wordmark">
-          Random <span>Fighters</span>
+          Random<span>Fighter</span>
         </div>
       </div>
 
       <ul className="navbar__links">
         <li><a href="#about">Sistema</a></li>
-        <li><a href="#roles">Acceso</a></li>
         <li><a href="#how">Cómo funciona</a></li>
+        <li><a href="#roles">Acceso</a></li>
+        <li><a href="#plans">Planes</a></li>
       </ul>
     </nav>
   );

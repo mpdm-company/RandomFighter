@@ -117,6 +117,38 @@
 .roles__check--fighter { color: var(--red); }
 .roles__check--referee { color: var(--blue); }
 
+/* ─── Brand logo: elemento absolutamente independiente ─── */
+/*
+  Ajusta estos valores a gusto:
+    bottom / right  → posición dentro de la card
+    width           → tamaño del logo
+    Para que se "asoma" desde la esquina, usa valores negativos:
+      bottom: -20px; right: -20px;
+*/
+.roles__brand-logo {
+  position: absolute;
+  bottom: -10px;   /* ← cambiar para subir/bajar */
+  right:  -10px;   /* ← cambiar para entrar/salir de la esquina */
+  width: 150px;     /* ← cambiar tamaño */
+  height: 150px;
+  object-fit: contain;
+  opacity: 0.18;   /* ← sutil por defecto; subir para más presencia */
+  pointer-events: none;
+  filter: drop-shadow(0 0 12px rgba(0, 0, 0, 0.8));
+  transition: opacity 0.3s;
+}
+
+.RFM {
+  bottom: -20px;
+  width: 180px; 
+  height: 180px;
+
+}
+
+.roles__card:hover .roles__brand-logo {
+  opacity: 0.5;   /* ← leve reveal al hover */
+}
+
 /* Responsive */
 @media (max-width: 700px) {
   .roles__grid { grid-template-columns: 1fr; }

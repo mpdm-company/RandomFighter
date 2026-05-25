@@ -16,9 +16,9 @@ export default function App() {
       <Hero />
       {/*<StatsBar />*/}
       <About />
+      <HowItWorks />
       <Roles />
       <Plans />
-      <HowItWorks />
       <Footer />
     </>
   );
